@@ -1,31 +1,26 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taosnetwork/.github/main/profile/banner.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taosnetwork/.github/main/profile/banner.png">
-    <img src="https://raw.githubusercontent.com/taosnetwork/.github/main/profile/banner.png" width="100%" alt="Banner da Taos Network">
-  </picture>
+  <a href="https://novacapital.gg/">
+    <img src="https://raw.githubusercontent.com/taosnetwork/.github/main/profile/banner.png" width="100%" alt="Taos Network. Visite o site do Nova Capital Roleplay.">
+  </a>
 </p>
 
 ## Quem somos
 
-A Taos Network desenvolve a infraestrutura e os sistemas por trás de comunidades de roleplay em GTA: San Andreas. Cuidamos tanto do que acontece dentro do jogo quanto do que mantém o servidor de pé, com foco em estabilidade, desempenho e suporte próximo da comunidade.
+A Taos Network desenvolve projetos de entretenimento digital. Reunimos criação, desenvolvimento de sistemas e operação de servidores para construir experiências de roleplay que evoluem junto com a comunidade.
 
-## Nossas criações
+## [Nova Capital Roleplay](https://novacapital.gg/)
 
-### 🎮 [Nova Capital Roleplay](https://novacapital.gg/)
+O Nova Capital Roleplay é nosso principal projeto. Criamos uma cidade em **GTA:SA** onde jogadores podem se conhecer, interpretar seus personagens e construir histórias juntos.
 
-O Nova Capital é nosso principal projeto. Desenvolvemos sistemas próprios de economia e eventos para dar vida à cidade, além de ferramentas de monitoramento para acompanhar a operação do servidor.
+Desenvolvemos sistemas próprios de economia e eventos para dar aos jogadores mais caminhos dentro da cidade. Cada sistema parte de uma pergunta: que novas histórias ele permite contar?
 
-## O que nos guia
+## Nossa missão
 
-- **Estabilidade em jogo.** Priorizamos o desempenho nos momentos de maior movimento.
-- **Jogabilidade que dá vontade de voltar.** Criamos sistemas e eventos que abrem espaço para novas histórias.
-- **Comunidade presente nas decisões.** Ouvimos quem joga para entender o que precisa melhorar.
-- **Suporte próximo.** Acompanhamos os problemas e damos retorno à comunidade.
+Queremos elevar o padrão do roleplay em **GTA:SA**. Para isso, ouvimos quem joga, aprimoramos a experiência a partir do que acontece na cidade e cuidamos da estabilidade do servidor para que a comunidade possa se concentrar no jogo.
 
 ---
 
 <p align="center">
   📧 <a href="mailto:contato@taosnetwork.com.br">contato@taosnetwork.com.br</a> ·
-  🌐 <a href="https://taosnetwork.com.br">taosnetwork.com.br</a>
+  🌐 <a href="https://taosnetwork.com.br/">taosnetwork.com.br</a>
 </p>
