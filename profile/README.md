@@ -1,7 +1,7 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/taosnetwork/.github/main/profile/banner.png" width="100%">
-
+  <a>
+    <img src="https://raw.githubusercontent.com/taosnetwork/.github/main/profile/banner.png" width="100%" alt="Banner da Taos Network">
+  </a>
 </div>
 
 ## Quem somos
